@@ -1,0 +1,292 @@
+{
+  "_comment": "SEO-optimized field filtering for DataForSEO MCP server (9 modules, 79 tools). Reduces token usage ~75% by returning only SEO-relevant fields. Used via FIELD_CONFIG_PATH env var.",
+  "serp": {
+    "items": {
+      "type": true,
+      "rank_group": true,
+      "rank_absolute": true,
+      "position": true,
+      "title": true,
+      "description": true,
+      "url": false,
+      "domain": true,
+      "breadcrumb": true,
+      "featured_snippet": true,
+      "is_featured_snippet": true,
+      "rating": true,
+      "timestamp": true,
+      "local_pack": false,
+      "ai_overview": false,
+      "people_also_ask": false,
+      "related_searches": true,
+      "knowledge_graph": true,
+      "video": {
+        "title": true,
+        "url": true,
+        "channel_name": true,
+        "views_count": true,
+        "timestamp": true
+      },
+      "images": {
+        "type": true,
+        "rank_group": true,
+        "rank_absolute": true,
+        "title": true,
+        "alt": false,
+        "url": true,
+        "source_url": true,
+        "image_url": true,
+        "domain": false,
+        "encoded_url": true
+      }
+    }
+  },
+  "keywords_data": {
+    "keyword": true,
+    "search_volume": false,
+    "cpc": false,
+    "competition": true,
+    "competition_level": true,
+    "monthly_searches": true,
+    "categories": false,
+    "search_partners_search_volume": false
+  },
+  "dataforseo_labs": {
+    "keyword_data": {
+      "keyword": true,
+      "search_volume": true,
+      "cpc": true,
+      "competition": true,
+      "competition_level": false,
+      "keyword_difficulty": true,
+      "search_intent": true,
+      "search_intent_secondary": true,
+      "monthly_searches": true
+    },
+    "domain_data": {
+      "domain": true,
+      "rank": true,
+      "organic_count": true,
+      "organic_traffic": true,
+      "organic_cost": true,
+      "etv": false,
+      "keywords_count": true,
+      "is_competitor": true
+    },
+    "ranked_keywords": {
+      "keyword": true,
+      "rank_group": true,
+      "rank_absolute": true,
+      "url": true,
+      "search_volume": true,
+      "cpc": true,
+      "competition": true,
+      "traffic_share": true,
+      "serp_features": true,
+      "etv": true
+    },
+    "intersection": {
+      "keyword": true,
+      "rank_group": true,
+      "rank_absolute": true,
+      "url": true,
+      "search_volume": true,
+      "domain": true
+    },
+    "traffic_estimation": {
+      "domain": true,
+      "organic_traffic": true,
+      "organic_cost": true,
+      "etv": true,
+      "count": true
+    },
+    "relevant_pages": {
+      "url": true,
+      "rank": false,
+      "etv": true,
+      "keywords_count": true,
+      "organic_traffic": true
+    }
+  },
+  "backlinks": {
+    "summary": {
+      "target": true,
+      "total_backlinks": true,
+      "total_referring_domains": true,
+      "rank": true,
+      "backlinks_spam_score": true,
+      "dofollow": true,
+      "nofollow": true,
+      "new_backlinks": true,
+      "lost_backlinks": false,
+      "broken_backlinks": true,
+      "referring_domains_nofollow": true,
+      "referring_ips": true,
+      "referring_subnets": true
+    },
+    "items": {
+      "url_from": true,
+      "url_to": false,
+      "domain_from": true,
+      "domain_to": true,
+      "anchor": true,
+      "rank": false,
+      "page_from_rank": true,
+      "dofollow": true,
+      "type": true,
+      "is_new": true,
+      "is_lost": true,
+      "first_seen": true,
+      "last_seen": false,
+      "tld_from": false
+    },
+    "anchors": {
+      "anchor": true,
+      "backlinks": true,
+      "referring_domains": true,
+      "dofollow": true,
+      "first_seen": true
+    },
+    "referring_domains": {
+      "domain": false,
+      "rank": true,
+      "backlinks": true,
+      "dofollow": true,
+      "first_seen": false,
+      "tld": true
+    },
+    "spam_score": {
+      "target": true,
+      "spam_score": true
+    },
+    "timeseries": {
+      "date": true,
+      "rank": false,
+      "total_backlinks": true,
+      "total_referring_domains": true,
+      "new_backlinks": true,
+      "lost_backlinks": false
+    }
+  },
+  "onpage": {
+    "instant_pages": {
+      "url": true,
+      "status_code": true,
+      "meta": {
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "robots": true,
+        "hreflang": true
+      },
+      "content": {
+        "plain_text_word_count": true,
+        "plain_text_rate": false
+      },
+      "page_timing": {
+        "time_to_interactive": true,
+        "dom_complete": true,
+        "largest_contentful_paint": true,
+        "cumulative_layout_shift": true,
+        "first_contentful_paint": true
+      },
+      "onpage_score": false,
+      "total_dom_size": true,
+      "checks": true,
+      "broken_links": true
+    },
+    "content_parsing": {
+      "url": true,
+      "plain_text": false,
+      "plain_text_word_count": true
+    },
+    "lighthouse": {
+      "categories": true,
+      "audits": true
+    }
+  },
+  "domain_analytics": {
+    "technologies": {
+      "technology": true,
+      "category": true,
+      "version": true
+    },
+    "whois": {
+      "domain": true,
+      "registrar": true,
+      "creation_date": false,
+      "expiration_date": true,
+      "updated_date": true,
+      "nameservers": true,
+      "registrant": {
+        "name": true,
+        "organization": true,
+        "country": true
+      }
+    }
+  },
+  "business_data": {
+    "business_listings": {
+      "title": true,
+      "description": true,
+      "category": false,
+      "address": false,
+      "phone": true,
+      "domain": false,
+      "rating": false,
+      "reviews_count": true,
+      "is_claimed": false
+    }
+  },
+  "content_analysis": {
+    "summary": {
+      "sentiment": true,
+      "readability": false,
+      "keyword_density": true,
+      "toxicity": true,
+      "information_score": true,
+      "adult_content": false,
+      "language": false,
+      "connotation_types": true
+    },
+    "search": {
+      "url": true,
+      "title": true,
+      "snippet": true,
+      "domain": false,
+      "sentiment": true,
+      "language": true,
+      "date": true,
+      "content_quality_score": false
+    },
+    "phrase_trends": {
+      "phrase": false,
+      "date": true,
+      "frequency": false,
+      "sentiment": true
+    }
+  },
+  "ai_optimization": {
+    "chatgpt_scraper": {
+      "html": true,
+      "sources": true,
+      "urls": false,
+      "status": true
+    },
+    "keyword_data": {
+      "keyword": true,
+      "search_volume": true,
+      "location_code": true,
+      "language_code": true
+    },
+    "llm_mentions": {
+      "keyword": true,
+      "domain": true,
+      "url": false,
+      "mention_count": true,
+      "model": true,
+      "timestamp": true,
+      "metrics": true
+    }
+  }
+}
